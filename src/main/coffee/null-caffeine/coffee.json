@@ -1,0 +1,16 @@
+{
+    "name": "Localhost Null Caffeine Roast",
+    "version": "1.0.0",
+    "status": "stable",
+    "caffeine": false,
+    "roast": "medium",
+    "flavors": [],
+    "release_notes": [
+        {
+            "release_version": "1.0.0",
+            "notes": "Caffeine service has been disabled for improved nighttime compatibility. All core coffee functionality remains operational."
+        }
+    ],
+    "about": "This smooth medium roast offers a balanced flavor profile with notes of caramel and bright citrus. It features a blend of Caturra, Bourbon, Catuai, Pache, and Catimor coffee varieties for a clean, approachable cup with a gently sweet finish.",
+    "shop_url": "https://localhostcoffee.io/products/null-caffeine-roast"
+}

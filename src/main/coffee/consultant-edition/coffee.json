@@ -1,0 +1,18 @@
+{
+    "name": "Localhost Consultant Edition Roast",
+    "version": "0.8.20",
+    "status": "beta",
+    "caffeine": true,
+    "roast": "medium",
+    "flavors": [
+        "smores"
+    ],
+    "release_notes": [
+        {
+            "release_version": "0.8.20",
+            "notes": "Tuned brewing logic for long meetings, confident recommendations, and just enough hands-on development to keep the implementation team on their toes. Best suited for architecture reviews, expert guidance, stakeholder calls, and the occasional \"quick\" code change before handing things back to the full-time team."
+        }
+    ],
+    "about": "A blend of single origin coffee, lightly flavored with natural flavorings.",
+    "shop_url": "https://localhostcoffee.io/products/consultant-edition"
+}

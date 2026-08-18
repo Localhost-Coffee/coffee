@@ -1,0 +1,16 @@
+{
+    "name": "Localhost Backend Full Stack Roast",
+    "version": "1.0.0",
+    "status": "stable",
+    "caffeine": true,
+    "roast": "medium",
+    "flavors": [],
+    "release_notes": [
+        {
+            "release_version": "1.0.0",
+            "notes": "Merged frontend polish with backend horsepower into a single production-ready blend, with an extra caffeine boost for handling the entire stack. Built for developers who own the UI, the API, the database, the deployment, and whatever broke after the last release."
+        }
+    ],
+    "about": "Breakfast blend with added Robusta for a stronger cup and an extra caffeine boost.",
+    "shop_url": "https://localhostcoffee.io/products/full-stack-roast"
+}

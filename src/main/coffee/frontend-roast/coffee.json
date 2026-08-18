@@ -1,0 +1,19 @@
+{
+    "name": "Localhost Frontend Developer Roast",
+    "version": "1.0.0",
+    "status": "stable",
+    "caffeine": true,
+    "roast": "medium",
+    "flavors": [
+        "cinnamon",
+        "hazelnut"
+    ],
+    "release_notes": [
+        {
+            "release_version": "1.0.0",
+            "notes": "Added a flavored profile, improved visual polish, and tuned the experience for maximum user-facing delight. Built for frontend developers who know presentation matters, details matter, and sometimes the coffee should have a little more"
+        }
+    ],
+    "about": "A smooth medium roast flavored with warm cinnamon and rich hazelnut for a mellow, balanced cup with a gently sweet, nutty finish.\nMade with specialty-grade, single-origin coffee roasted in small batches, then flavored while still warm to help the cinnamon and hazelnut notes blend evenly throughout the beans.\n*Natural Flavoring",
+    "shop_url": "https://localhostcoffee.io/products/frontend-developer-roast"
+}

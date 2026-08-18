@@ -1,0 +1,22 @@
+{
+    "name": "Localhost Vibe Coder Roast",
+    "version": "0.7.25",
+    "status": "beta",
+    "caffeine": true,
+    "roast": "medium",
+    "flavors": [
+        "dubai_chocolate"
+    ],
+    "release_notes": [
+        {
+            "release_version": "0.7.25",
+            "notes": "Fixed issue where AI agent deletes production database by accident."
+        },
+        {
+            "release_version": "0.6.1",
+            "notes": "Introduced brewing support for prompt-driven development, accelerated prototyping, and loosely supervised code generation."
+        }
+    ],
+    "about": "A smooth blend of single-origin coffees, lightly enhanced with natural flavoring for a balanced and subtle finish.",
+    "shop_url": "https://localhostcoffee.io/products/vibe-coder"
+}
